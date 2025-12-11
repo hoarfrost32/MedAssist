@@ -1,0 +1,77 @@
+* {
+  box-sizing: border-box;
+}
+html{
+  height: 100%;
+
+}
+body {
+  font-size: 14px;
+  background-color: rgba(229,253,255,1);
+  align-content: center;
+  margin: 10%;
+  height: 100%;
+}
+button {
+  width: 56px;
+  height: 28px;
+  font-family: Kumbh Sans;
+  background: rgba(0,124,117,1);
+  color: #fff;
+  align-content: center;
+  vertical-align: middle;
+  border-radius: 8px;
+  overflow: hidden;
+}
+#input-table {
+  width: 100%;
+  top: 0px;
+  left: 0px;
+  overflow: hidden;
+  height: 15%;
+}
+#buttons-table {
+  width: 100%;
+  overflow: hidden;
+}
+#ans {
+  width: 80%;
+  height: 30%;
+  background-color: #fff;
+  font-family: Kumbh Sans;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.wrap{
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background-color: #fff;
+}
+#input {
+  width: 100%;
+  overflow: hidden;
+  font-family: Kumbh Sans;
+  align-self: center;
+  height: 100%;
+  border-radius: 8px;
+  border-color: transparent;
+  background-color: rgba(0, 124, 118, 0.187);
+
+}
+table{
+  align-content: center;
+}
+tr{
+  align-content: center;
+  width: 100%;
+  height: 100%;
+}
+td{
+  align-content: center;
+  height: 100%;
+  padding: 2%;
+}
+.send-class{
+  float: right;
+}

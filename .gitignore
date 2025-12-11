@@ -1,0 +1,6 @@
+.venv/
+*.json
+*.csv
+*.db
+*.gguf
+*.bin
